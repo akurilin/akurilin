@@ -6,19 +6,19 @@
 - 🎙️ **[Eloquence](https://github.com/akurilin/eloquence)** - Real-time conversation coaching that alerts you on speaking pace, fillers, and pauses
 - 🖼️ **[smugless](https://github.com/akurilin/smugless)** - A nearly free-to-host open source photo portfolio with an admin
 - 📨 **[msgmcp](https://github.com/akurilin/msgmcp)** - Access to your Mac's iMessage, WhatsApp, Telegram and Signal for cloud agents over Tailscale
-- ☁️ **[Cloudbox](https://github.com/akurilin/cloudbox)** - Run sandboxed AI agents in AWS from the command line or by email
 - 🎛️ **[kommand](https://github.com/akurilin/kommand)** - A safe, modular runtime for Python + AI automations
-- 🐍 **[Pystack](https://github.com/akurilin/pystack)** - An opinionated scaffold for a modern Python and TypeScript web app
 - 🗓️ **[Social](https://github.com/akurilin/social)** - An agentic social events crawler, aggregator and visualizer
 - 🔁 **[Followuper](https://github.com/akurilin/followuper)** - Finds conversations you forgot to follow up on
 - 📡 **[Spotter](https://github.com/akurilin/spotter)** - Notifies you when a WhatsApp group starts a relevant topic
 - 🐋 **[Wale](https://github.com/akurilin/wale)** - Kale on the Web
-- 📷 **[Koom](https://github.com/akurilin/koom)** - A low-cost self-hosted open source alternative to Loom
-- 🔮 **[Kiro](https://github.com/akurilin/kiro)** - A Discord voice bot that answers game questions so players never have to alt-tab
 - 🍃 **[Kale](https://github.com/akurilin/kale)** - An agentic desktop word processor for technical essay writers
+- 📷 **[Koom](https://github.com/akurilin/koom)** - A low-cost self-hosted open source alternative to Loom
 - 💬 **[Multitrack](https://github.com/akurilin/multitrack)** - Cross-provider concurrent agent transcript publisher
+- ☁️ **[Cloudbox](https://github.com/akurilin/cloudbox)** - Run sandboxed AI agents in AWS from the command line or by email
+- 🔮 **[Kiro](https://github.com/akurilin/kiro)** - A Discord voice bot that answers game questions so players never have to alt-tab
 - 🖥️ **[CUI](https://github.com/akurilin/cui)** - A minimalist UI system built with C and SDL3
 - 🦀 **[RUI](https://github.com/akurilin/rui)** - A minimalist UI system built with Rust and SDL3
+- 🐍 **[Pystack](https://github.com/akurilin/pystack)** - An opinionated scaffold for a modern Python and TypeScript web app
 - 📬 **[Queues](https://github.com/akurilin/queues)** - Exploration of queue fundamentals with AWS SQS
 - 📊 **[WhoIsHiringReport](https://github.com/akurilin/whoishiringreport)** - Interactive report about HN's Who's Hiring posts
 - 🔍 **[Rekommend](https://github.com/akurilin/rekommend)** - Exploration of content-based recommendation systems
