@@ -22,6 +22,7 @@
 - 📬 **[Queues](https://github.com/akurilin/queues)** - Exploration of queue fundamentals with AWS SQS
 - 📊 **[WhoIsHiringReport](https://github.com/akurilin/whoishiringreport)** - Interactive report about HN's Who's Hiring posts
 - 🔍 **[Rekommend](https://github.com/akurilin/rekommend)** - Exploration of content-based recommendation systems
+- 🌍 **[Country Filter for X](https://github.com/akurilin/CountryFilterForX)** - Browser extension that hides or blurs X posts from the countries and regions you choose
 - 🔀 **[GAcctSwitcher](https://github.com/akurilin/gacctswitcher)** - Google account switcher plugin for users with multiple Google accounts
 - 🔇 **[HN User Muter](https://github.com/akurilin/hn-user-muter)** - Browser extension for muting users on Hacker News
 - 🐱 **[Whisk](https://store.steampowered.com/app/3602270/Whisk/)** - A two-player UE5 fast-paced platformer
