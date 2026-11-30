@@ -2,6 +2,7 @@
 
 ## Recent Public Projects
 
+- 🚀 **[DRIFT](https://github.com/akurilin/spaceships)** - Browser-based 6-DOF Three.js space flight game with procedurally built ships and frontier sectors
 - 🎧 **[Long Voice](https://github.com/akurilin/longvoice)** - Long-form spoken conversations with AI that you can interrupt, pause and resume any time
 - 🎙️ **[Eloquence](https://github.com/akurilin/eloquence)** - Real-time conversation coaching that alerts you on speaking pace, fillers, and pauses
 - 🖼️ **[smugless](https://github.com/akurilin/smugless)** - A nearly free-to-host open source photo portfolio with an admin
