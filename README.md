@@ -11,7 +11,7 @@
 - 🗓️ **[Social](https://github.com/akurilin/social)** - An agentic social events crawler, aggregator and visualizer
 - 🔁 **[Followuper](https://github.com/akurilin/followuper)** - Finds conversations you forgot to follow up on
 - 📡 **[Spotter](https://github.com/akurilin/spotter)** - Notifies you when a WhatsApp group starts a relevant topic
-- 🐋 **[Wale](https://github.com/akurilin/wale)** - Kale on the Web
+- 🐋 **[Wale](https://github.com/akurilin/wale)** - A much-improved web-based version of Kale
 - 🍃 **[Kale](https://github.com/akurilin/kale)** - An agentic desktop word processor for technical essay writers
 - 📷 **[Koom](https://github.com/akurilin/koom)** - A low-cost self-hosted open source alternative to Loom
 - 💬 **[Multitrack](https://github.com/akurilin/multitrack)** - Cross-provider concurrent agent transcript publisher
