@@ -3,17 +3,17 @@
 ## Recent Public Projects
 
 - 🚀 **[DRIFT](https://github.com/akurilin/spaceships)** - Browser-based 6-DOF Three.js space flight game with procedurally built ships and frontier sectors
+- 📷 **[Koom](https://github.com/akurilin/koom)** - A low-cost self-hosted open source alternative to Loom
+- 🐋 **[Wale](https://github.com/akurilin/wale)** - A much-improved web-based version of Kale
+- 🗓️ **[Social](https://github.com/akurilin/social)** - An agentic social events crawler, reviewer, aggregator and visualizer
 - 🎧 **[Long Voice](https://github.com/akurilin/longvoice)** - Long-form spoken conversations with AI that you can interrupt, pause and resume any time
 - 🎙️ **[Eloquence](https://github.com/akurilin/eloquence)** - Real-time conversation coaching that alerts you on speaking pace, fillers, and pauses
 - 🖼️ **[smugless](https://github.com/akurilin/smugless)** - A nearly free-to-host open source photo portfolio with an admin
 - 📨 **[msgmcp](https://github.com/akurilin/msgmcp)** - Access to your Mac's iMessage, WhatsApp, Telegram and Signal for cloud agents over Tailscale
 - 🎛️ **[kommand](https://github.com/akurilin/kommand)** - A safe, modular runtime for Python + AI automations
-- 🗓️ **[Social](https://github.com/akurilin/social)** - An agentic social events crawler, aggregator and visualizer
 - 🔁 **[Followuper](https://github.com/akurilin/followuper)** - Finds conversations you forgot to follow up on
 - 📡 **[Spotter](https://github.com/akurilin/spotter)** - Notifies you when a WhatsApp group starts a relevant topic
-- 🐋 **[Wale](https://github.com/akurilin/wale)** - A much-improved web-based version of Kale
 - 🍃 **[Kale](https://github.com/akurilin/kale)** - An agentic desktop word processor for technical essay writers
-- 📷 **[Koom](https://github.com/akurilin/koom)** - A low-cost self-hosted open source alternative to Loom
 - 💬 **[Multitrack](https://github.com/akurilin/multitrack)** - Cross-provider concurrent agent transcript publisher
 - ☁️ **[Cloudbox](https://github.com/akurilin/cloudbox)** - Run sandboxed AI agents in AWS from the command line or by email
 - 🔮 **[Kiro](https://github.com/akurilin/kiro)** - A Discord voice bot that answers game questions so players never have to alt-tab
