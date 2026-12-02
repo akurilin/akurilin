@@ -24,7 +24,7 @@
 - 📊 **[WhoIsHiringReport](https://github.com/akurilin/whoishiringreport)** - Interactive report about HN's Who's Hiring posts
 - 🔍 **[Rekommend](https://github.com/akurilin/rekommend)** - Exploration of content-based recommendation systems
 - 🌍 **[Country Filter for X](https://github.com/akurilin/CountryFilterForX)** - Browser extension that hides or blurs X posts from the countries and regions you choose
-- 📅 **[Kalendar](https://github.com/akurilin/kalendar)** - Browser extension that overlays a side-by-side week calendar on Gmail for picking and inserting formatted meeting times
+- 📅 **[Kalendar](https://github.com/akurilin/kalendar)** - Side-by-side week calendar extension for Gmail to pick and insert meeting times
 - 🔀 **[GAcctSwitcher](https://github.com/akurilin/gacctswitcher)** - Google account switcher plugin for users with multiple Google accounts
 - 🔇 **[HN User Muter](https://github.com/akurilin/hn-user-muter)** - Browser extension for muting users on Hacker News
 - 🐱 **[Whisk](https://store.steampowered.com/app/3602270/Whisk/)** - A two-player UE5 fast-paced platformer
