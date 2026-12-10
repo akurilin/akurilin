@@ -4,7 +4,7 @@
 
 - 🚀 **[DRIFT](https://github.com/akurilin/spaceships)** - Browser-based 6-DOF Three.js space flight game with procedurally built ships and frontier sectors
 - 📷 **[Koom](https://github.com/akurilin/koom)** - A low-cost self-hosted open source alternative to Loom
-- 🐋 **[Wale](https://github.com/akurilin/wale)** - A much-improved web-based version of Kale
+- 🐋 **[Wale](https://github.com/akurilin/wale)** - Document editor with a built-in AI agent harness for research and revision
 - 🗓️ **[Social](https://github.com/akurilin/social)** - An agentic social events crawler, reviewer, aggregator and visualizer
 - 🎧 **[Long Voice](https://github.com/akurilin/longvoice)** - Long-form spoken conversations with AI that you can interrupt, pause and resume any time
 - 🎙️ **[Eloquence](https://github.com/akurilin/eloquence)** - Real-time conversation coaching that alerts you on speaking pace, fillers, and pauses
