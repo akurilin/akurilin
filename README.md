@@ -8,7 +8,7 @@
 - 🗓️ **[Social](https://github.com/akurilin/social)** - An agentic social events crawler, reviewer, aggregator and visualizer
 - 🎧 **[Long Voice](https://github.com/akurilin/longvoice)** - Long-form spoken conversations with AI that you can interrupt, pause and resume any time
 - 🎙️ **[Eloquence](https://github.com/akurilin/eloquence)** - Real-time conversation coaching that alerts you on speaking pace, fillers, and pauses
-- 🎞️ **[Viewer](https://github.com/akurilin/viewer)** - A fast, native macOS app for browsing large folders of photos and videos
+- 🎞️ **[viewer](https://github.com/akurilin/viewer)** - A fast, native macOS app for browsing large folders of photos and videos
 - 🖼️ **[smugless](https://github.com/akurilin/smugless)** - A nearly free-to-host open source photo portfolio with an admin
 - 📨 **[msgmcp](https://github.com/akurilin/msgmcp)** - Access to your Mac's iMessage, WhatsApp, Telegram and Signal for cloud agents over Tailscale
 - 🎛️ **[kommand](https://github.com/akurilin/kommand)** - A safe, modular runtime for Python + AI automations
